@@ -1,1 +1,3 @@
-# kyrt.my.id
+# KYRT.MY.ID
+
+Open-source Hosting
